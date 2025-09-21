@@ -181,7 +181,7 @@ const PathfindingVisualizer = () => {
       <div className="footer">
         <h1>Pathfinding Visualizer</h1>
         <div className="link-img-container">
-          <a href="">
+          <a href="https://github.com/RachitMittal247/PathfindingVisualizer.git">
             Source Code
           </a>
           <FaGithub size={30} />
