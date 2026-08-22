@@ -30,7 +30,7 @@ const Description = () => {
       <div className="scrollable-content">
         {currentPage === 1 && (
           <div className="intro-page">
-            <h2>Welcome to Pathfinder!</h2>
+            <h2>Welcome to Kunal's Pathfinder!</h2>
             <p>This quick guide will help you get started:</p>
             <ul>
               <li>
